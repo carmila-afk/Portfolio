@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work | Project Showcase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<style>
+    /* --- Showcase Page Target: Portrait Layout Rules --- */
+.showcase-container.portrait-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    max-width: 950px; /* Slimmer page wrap to complement tall images beautifully */
+}
+
+/* Re-enables clean side-by-side flexbox alignment */
+.portrait-layout .showcase-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    background-color: var(--bg-dark-gray);
+    padding: 35px;
+    border-radius: 20px;
+}
+
+.portrait-layout .showcase-item.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Portrait Image Frame Customization */
+.portrait-frame {
+    flex: 0.8; /* Takes up slightly less horizontal room than landscape formats */
+    max-width: 280px; /* Prevents portrait mobile screenshots from scaling too massive width-wise */
+    aspect-ratio: 9 / 16; /* Standard smartphone screenshot profile ratio */
+    overflow: hidden;
+    border-radius: 14px;
+    border: 2px solid rgba(168, 85, 247, 0.15);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures screenshots fit the container fully without pixel stretching */
+    display: block;
+}
+
+.portrait-layout .showcase-details {
+    flex: 1.4;
+}
+
+/* --- Mobile Responsiveness for Portrait View --- */
+@media (max-width: 768px) {
+    .portrait-layout .showcase-item, 
+    .portrait-layout .showcase-item.reverse {
+        flex-direction: column; /* Stacks image nicely over text on standard smartphone displays */
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .portrait-frame {
+        max-width: 240px; /* Marginally scales frame scale down on ultra-small viewport sizes */
+        width: 100%;
+    }
+    
+    .portrait-layout .showcase-details h2 {
+        font-size: 1.5rem;
+    }
+}
+</style>
+
+<body class="showcase-page">
+
+    <header>
+        <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">Port<span>folio</span></a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html#hero">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects" class="active-link">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="showcase-hero">
+        <h1>Project <span>Showcase</span></h1>
+        <p>A detailed look into the technical solutions, software utilities, and frameworks I've built.</p>
+    </section>
+
+    <main class="showcase-container portrait-layout">
+
+        
+
+        <div class="showcase-item reverse">
+            <div class="showcase-image portrait-frame">
+                <img src="Pictures\955c9153-8900-468e-9204-cc3ce9925b33.jpg" alt="Cybersecurity Mobile Application UI">
+            </div>
+            <div class="showcase-details">
+                <span class="project-category">Schedule</span>
+                <h2>Schedule Application Page</h2>
+               
+                <div class="tech-stack">
+                    <span>View Calendar</span>
+                    <span>Schedule an Appointment</span>
+                    <span>View Available schedules</span>
+                </div>
+            </div>
+        </div>
+<div class="showcase-item">
+            <div class="showcase-image portrait-frame">
+                <img src="Pictures\a5925135-b721-49a8-8b32-dfb4922f1dfa.jpg" alt="Santo Tomas Health Management System Mobile View">
+            </div>
+            <div class="showcase-details">
+                <span class="project-category">Profile</span>
+                <h2>Profile Page</h2>
+                <div class="tech-stack">
+                    <span>View Profile</span>
+                    <span>Edit Profile</span>
+                </div>
+            </div>
+        </div>
+        <div class="showcase-item reverse">
+            <div class="showcase-image portrait-frame">
+                <img src="Pictures\c587fa96-a7ad-48d1-b13a-ccf615822dba.jpg" alt="Cybersecurity Mobile Application UI">
+            </div>
+            <div class="showcase-details">
+                <span class="project-category">Services</span>
+                <h2>Service Application Page</h2>
+                <div class="tech-stack">
+                    <span>Apply services</span>
+                    <span>View available services</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Carmila. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
